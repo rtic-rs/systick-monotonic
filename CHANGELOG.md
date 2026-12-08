@@ -11,12 +11,21 @@ For each category, *Added*, *Changed*, *Fixed* add new entries at the top!
 
 ### Added
 
+### Fixed
+
+### Changed
+
+## [v2.0.0] - 2026-12-09
+
+### Added
+
 - Add Clippy to CI
 
 ### Fixed
 
 ### Changed
 
+- Switch from fugit 0.3 to 0.4
 - Use native GHA rustup and cargo
 
 ## [v1.0.1]
